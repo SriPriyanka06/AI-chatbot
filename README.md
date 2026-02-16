@@ -1,0 +1,1 @@
+The College AI Chatbot is a conversational assistant designed to provide students, staff,praents for admission and faculty with information and services related to college activities, courses, events, and more. The chatbot uses Natural Language Processing (NLP) to understand queries and respond with relevant information.
